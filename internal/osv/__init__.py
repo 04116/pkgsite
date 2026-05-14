@@ -1,0 +1,41 @@
+from internal.osv.osv import (  # noqa: F401
+    Affected,
+    Credit,
+    DatabaseSpecific,
+    Ecosystem,
+    EcosystemSpecific,
+    Entry,
+    GoCmdModulePath,
+    GoEcosystem,
+    GoStdModulePath,
+    Module,
+    Package,
+    Range,
+    RangeEvent,
+    RangeType,
+    RangeTypeSemver,
+    Reference,
+    ReferenceType,
+    ReferenceTypeAdvisory,
+    ReferenceTypeArticle,
+    ReferenceTypeEvidence,
+    ReferenceTypeFix,
+    ReferenceTypePackage,
+    ReferenceTypeReport,
+    ReferenceTypeWeb,
+)
+from internal.osv import affected as _affected  # noqa: F401  (attaches methods on Entry)
+from internal.osv.review_status import (  # noqa: F401
+    ReviewStatus,
+    ReviewStatusReviewed,
+    ReviewStatusUnknown,
+    ReviewStatusUnreviewed,
+    ReviewStatusValues,
+    ToReviewStatus,
+)
+from internal.osv.semver import (  # noqa: F401
+    AffectsSemver,
+    CanonicalizeSemver,
+    LatestFixedVersion,
+    LessSemver,
+)
